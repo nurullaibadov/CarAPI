@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Citycarsss.API/Citycarsss.API.csproj" />
+  <Project Path="CityCarsss.Application/CityCarsss.Application.csproj" />
+  <Project Path="CityCarsss.Domain/CityCarsss.Domain.csproj" />
+  <Project Path="Citycarsss.Infrastructure/Citycarsss.Infrastructure.csproj" />
+</Solution>
