@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CityCarsss.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ce4aace6c779a104be7bab90073b6bfbced5fd9")]
 [assembly: System.Reflection.AssemblyProductAttribute("CityCarsss.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CityCarsss.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
